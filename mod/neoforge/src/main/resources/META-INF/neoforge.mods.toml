@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "lanrelay"
+version = "${version}"
+displayName = "lanrelay"
+description = '''
+Expose an Open to LAN world through a self-hosted lanrelay relay.
+'''
+
+[[mixins]]
+config = "lanrelay.mixins.json"
+
+[[dependencies.lanrelay]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.11.0,21.12)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.lanrelay]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.11,1.21.12)"
+ordering = "NONE"
+side = "BOTH"

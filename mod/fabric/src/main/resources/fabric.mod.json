@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "lanrelay",
+  "version": "${version}",
+  "name": "lanrelay",
+  "description": "Expose an Open to LAN world through a self-hosted lanrelay relay.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.lanrelay.fabric.LanRelayFabricClient"
+    ],
+    "server": [
+      "dev.lanrelay.fabric.LanRelayFabricServer"
+    ]
+  },
+  "mixins": [
+    "lanrelay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": ">=1.21.11- <1.21.12-",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
